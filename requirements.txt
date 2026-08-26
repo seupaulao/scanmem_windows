@@ -1,0 +1,3 @@
+# scanmem Windows - Dependencies
+# All dependencies are from Python stdlib (ctypes, struct)
+# No external packages required
